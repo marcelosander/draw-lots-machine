@@ -1,0 +1,80 @@
+h1 {
+  font-size: 60px;
+  color: red;
+  text-align: center;
+}
+
+#configuracao-sorteio {
+  width: 400px;
+  margin: auto;
+}
+
+#configuracao-sorteio #item {
+  margin: 8px 0;
+  padding: 4px;
+  vertical-align: middle;
+  height: 30px;
+  line-height: 30px;
+}
+#configuracao-sorteio input {
+  text-align: center;
+  height: 24px;
+  line-height: 24px;
+  width: 80px;
+  float: right;
+  display: block;
+}
+
+#configuracao-sorteio label {
+  text-align: right;
+  vertical-align: middle;
+  height: 24px;
+  line-height: 24px;
+  width: 250px;
+  display: inline-block;
+}
+
+#sortear {
+  font-size: 30px;
+  margin: 30px auto;
+  font-weight: bold;
+  display: block;
+  width: 400px;
+  height: 80px;
+}
+
+#ultimos {
+  float: left;
+  width: 900px;
+
+}
+#ultimos .conteudo {
+  width: 300px;
+  margin: 0 auto;
+}
+#ultimos .conteudo ul {
+  list-style-type: disclosure-closed;
+}
+#ultimos .conteudo li {
+  font-size: 60px;
+  color: red;
+  font-weight: bold;
+  padding: 12px;
+  text-decoration: dotted;
+}
+#resumo {
+  width: 300px;
+  float: right;
+  color: grey;
+}
+#resumo #total {
+  text-align: center;
+}
+#resumo #total b {
+  font-size: 50px;
+  color: grey;
+}
+#historico .conteudo {
+  overflow-y: auto;
+  max-height: 300px;
+}
