@@ -48,3 +48,13 @@ host: localhost:5000
 ### Backend
 
 host: localhost:3001
+
+
+# Telas
+
+<img width="1716" height="1051" alt="image" src="https://github.com/user-attachments/assets/43a11fe7-c778-41d8-886b-e013a3aa2b9f" />
+
+# Motivação
+
+Esse projeto teve como cenário problemático que motivou a necessidade de realizar sorteios em um evento na qual os resultados eram apresentados em um telão e não era possível depender de internet e tivesse uma usabilidade simples para aplicar a gestão e o fato de atualizar a página não poderia perder resultados de histórico.
+
